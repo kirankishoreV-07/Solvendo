@@ -1,0 +1,349 @@
+Counter({'FN': 91, 'FP': 25})
+FP 0.999 
+   A: Hirayx Steel LTD | GB | Birmingham | 311 Works, Birmingham | 09/01/1999 |  
+   B: HIRAYX STEEL LIMITED |  |  |  |  | B43040088
+FP 0.995 
+   A: Bharwan Allied Glass Pte Ltd | SG | Singapore | 106 Phase II, Singapore |  |  
+   B: BHARAN ALLIED GLASS PTE LTD | SG | Singapore |  | 1982 | 
+FP 0.739 
+   A: Nimbus National Foods Pte Limited | SG | Singapore | 54 Phase II, Singapore |  |  
+   B: Yashan Imports Solutions PTE. LTD. | SG | SIN | 54 Phase II, Singapore | 1989-04-17 | B56437090
+FP 0.928 
+   A: Delphi & Co Resins N.V. | NL |  | 221 Commerce House, Eindhoven |  | A67792381 
+   B: Yashan Imports Technologies N.V. | NL |  | 221 Commerce House, Eindhoven | 10/08/1980 | 
+FP 0.815 
+   A: Praszon United Agro Private Limited | IN | Indore | 355 Industrial Estate, Indore | 09/05/1961 | A30051878 
+   B: Praszon Agro Ltd | IN | Delhi | 260 Works, Delhi |  | 
+FP 0.582 
+   A: Caldera Imports Power Private Limited | IN |  | 63 Works, Ahmedabad | 7 Jan 2021 | A20130729 
+   B:  | NL |  |  | 01/07/2021 | 
+FP 0.680 
+   A: Chitzon Allied Agro SARL |  | Nantes |  | 31/02/1990 |  
+   B: Mahenzon Logistics SARL | FR | Nantes | 177 Trade Centre, Nantes | 31/02/1990 | 
+FP 0.997 
+   A: Xanzon International Minerals B.V | NL | ROT |  | 07/24/1988 | A42074000 
+   B: Xanzon Internatio | NL | Rotterdam | 106 Phase II, Rotterdam |  | 
+FP 0.933 
+   A: Greenfield Castings Co., Ltd. | JP | Nagoya |  |  | A57371454 
+   B: Greenfiel Global Castings CO LTD | JP |  | 141 Trade Centre, Nagoya |  | 
+FP 0.999 
+   A: Eriith Bearings PTE. LTD. | SG | Singapore |  | 06/01/1997 |  
+   B: Eriith & Co Bearings Pte Limited | SG | Singapore | 46 Chambers, Singapore |  | 
+FP 0.940 
+   A: Hiraind Allied Textiles Pte. Ltd. | SG | Singapore | 211 Trade Centre, Singapore |  | A38946641 
+   B: WENOSS OVERSEAS STEEL PTE. LTD. |  | Singapore | 211 Trade Centre, Singapore |  | B11936616
+FP 0.994 
+   A: Wenith Glass Pte Ltd |  | Singapore |  | 1995 | A56459866 
+   B: WENITH & CO GLASS SARL | FR |  |  |  | 
+FP 0.999 
+   A: Ravwan Group Solutions SARL | FR | LIL |  |  | A64299766 
+   B: Ravan Group Solutions S.A.R.L. |  | Lille |  |  | 
+FP 0.920 
+   A: praszon  group alloys sa | BR |  |  | 2004 |  
+   B: PRASZON GROUP ALLOYS S.A | BR |  |  |  | 
+FP 0.927 
+   A: Galara and Co Timber Pte Ltd | SG | Singapore |  | 21/06/2013 |  
+   B: galara timber pte. ltd. | SG | SIN | 313 Export Promotion Zone, Singapore | 12/04/1959 | B31739259
+FP 0.995 
+   A: Silverline and Co Shipping FZE | AE |  |  | 09/17/1999 | A24080541 
+   B: Silverline Shipping LLC. |  |  | 221 Industrial Estate, Atlanta | 01/19/1977 | 
+FP 0.999 
+   A: Oriel Imports Fasteners Pte Ltd |  |  |  | 2013 |  
+   B: Oriel Imports Fasteners Pte Ltd | SG | Singapore |  |  | B53146292
+FP 0.653 
+   A: Yashorn National Trading PTE. LTD. | SG | Singapore | 125 Tower, Singapore | 16/11/1992 |  
+   B: Yashorn National Pigments Pte Ltd | SG | Singapore | 292 Tower, Singapore |  | 
+FP 0.865 
+   A: Noresh  Logistics B.V. | NL | Utrecht | 160 Works, Utrecht | 31/02/1990 | A58346603 
+   B: Lakshmi Bearings B.V. | NL | Utrecht |  | 31/02/1990 | 
+FP 0.817 
+   A: Joross International Bearings Limited | GB | Manchester |  | 1968 |  
+   B: Joross Intl. Bearings Ltd. | GB |  |  |  | B76730613
+FP 0.990 
+   A: Pelell Intl. Fasteners INC | SG |  |  | 04/09/2016 |  
+   B: Pelell International Fasteners Inc | SG |  |  |  | 
+FP 0.995 
+   A: Lakeside Imports Pigments Pte Ltd | SG | Singapore | 158 Commerce House, Singapore | 1993-09-19 | A90692321 
+   B: Cedarwood United Granite Pte Ltd | SG |  | 158 Commerce House, Singapore |  | 
+FP 0.752 
+   A: Rudhyx  National Alloys SA | BR | Sao Paulo |  |  |  
+   B: Rudhyx Intl. Alloys SA | BR | Sao Paulo |  | 17/04/1966 | 
+FP 0.966 
+   A: Oriel International Technologies LTD | IN | Bengaluru | 133 Phase II, Bengaluru | 25/11/2016 |  
+   B: QUINEEN GROUP PACKAGING LIMITED | IN |  | 133 Phase II, Bengaluru |  | 
+FP 1.000 
+   A: Hirayx and Sons Steel Limited |  | Ahmedabad |  | 22/10/1999 |  
+   B: Bharavi Agro Limited | IN |  | 335 Business Park, Ahmedabad | 1999-10-22 | 
+FN -1.000 
+   A: Eriesh & Co Solutions FZE | AE | Dubai |  |  |  
+   B: Ulmura Fisheries Fze | AE | Dubai | 120 Works, Dubai | 12/28/1989 | 
+FN -1.000 
+   A: Lintel Logistics Ltda | BR | Sao Paulo |  |  | A97350423 
+   B: Lintel Imports Infrastructure Ltda | BR |  |  | 1981 | 
+FN -1.000 
+   A: Faluna Brothers Electronics NV | NL | Utrecht |  | 1959 |  
+   B: Ember & Co Capital N.V. | NL | Utrecht | 92 Works, Utrecht | 1959-06-24 | 
+FN -1.000 
+   A: BHARITH TRADING LTDA | BR | Sao Paulo |  | 01/12/1970 |  
+   B: Solyer Brothers Motors Ltda | BR | Sao Paulo |  |  | 
+FN 0.031 
+   A: Halith Global Technologies SARL | FR | Toulouse |  | 22 Feb 1966 |  
+   B: Chitika & Sons Bearings SARL | FR | Toulouse |  | 02/22/1966 | B78556112
+FN -1.000 
+   A: Dhanoda Exports Bearings Ltda | BR |  |  | 1975-02-09 |  
+   B: Quinust Ceramics Ltda | BR | Sao Paulo |  |  | 
+FN -1.000 
+   A: FALIND EXPORTS GLASS LLC | US |  |  | 1995 | A53289549 
+   B: Dhanith International Pharma LLC | US | Houston | 378 Commerce House, Houston |  | 
+FN 0.000 
+   A: Maplecroft Alloys Pte Limited | SG |  | 299 Tower, Singapore | 2021 |  
+   B: Stonebridge & Co Shipping Pte Limited |  | Singapore | 299 Tower, Singapore |  | 
+FN -1.000 
+   A:  | BR |  |  |  |  
+   B: Bharan & Sons Steel Ltda | BR | Belo Horizonte | 336 Tower, Belo Horizonte |  | 
+FN -1.000 
+   A: Arura  Imports Finance Private Limited | IN |  | 106 Export Promotion Zone, Bengaluru | 08/18/2015 |  
+   B: Shantavi Solutions Pvt. Ltd. | IN | Bengaluru |  | 2015 | 
+FN -1.000 
+   A: dhanesh global granite llc | US | Denver |  |  | A42043577 
+   B: Quinind Global Fasteners LLC | US | Denver | 208 Tower, Denver | 2008 | 
+FN 0.001 
+   A: Noresh & Co Shipping SA | FR | Marseille | 340 Trade Centre, Marseille | 02/06/1987 |  
+   B: Hiraind United Rubber SA | FR | Marseille |  | 02/06/1987 | 
+FN -1.000 
+   A: Yashard Group Minerals KK | JP | FUK |  | 1967 | A72799891 
+   B: Chiteen United Resins KK | JP |  |  |  | 
+FN -1.000 
+   A: Pinnacle Rubber Aktiengesellschaft | US | Atlanta |  |  | A59608198 
+   B: Summit Overseas Steel AG | US | Atlanta |  |  | 
+FN -1.000 
+   A: Yashwan National Shipping Pte Ltd | SG | Singapore | 205 Export Promotion Zone, Singapore |  |  
+   B: Maran Enterprises PTE. LTD. | SG | Singapore |  | 28/07/2003 | 
+FN -1.000 
+   A: Lakshmi Exports Pharmaceuticals SARL |  |  | 96 Phase II, Lille |  |  
+   B: Lorard Group Pigments SARL |  |  |  | 03/10/1987 | 
+FN -1.000 
+   A: Jororn Cables Pte Ltd |  | Singapore |  |  |  
+   B: JORORN CCABLES PTE LTD | SG |  |  | 1983-10-16 | 
+FN -1.000 
+   A: Fulcrum Allied Holdings SA | FR | Toulouse |  | 25/05/1973 | A28672467 
+   B: Pelzon Allied Cables S.A. | FR | Toulouse |  |  | 
+FN -1.000 
+   A: Shantuna United Forgings Ltd. |  | Edinburgh |  | 15/08/1954 | A81859552 
+   B: Bharara National Industries Ltd. | GB | Edinburgh |  |  | 
+FN -1.000 
+   A: Nimbus Polymers Pte. Ltd. | SG |  |  |  | A25820203 
+   B: Bhaross Imports Marine Pte. Ltd. | SG | Singapore | 271 Chambers, Singapore | 09/11/2023 | 
+FN -1.000 
+   A: Chitzon Allied Agro SARL |  | Nantes |  | 31/02/1990 |  
+   B: Yorzon Intl. Infrastructure SARL | FR | Nantes |  |  | 
+FN 0.111 
+   A: Belust Imports Fasteners SA |  | Bengaluru |  | 06/11/1969 |  
+   B: Bharith O/S Seeds S.A. | IN | Bengaluru | 286 Chambers, Bengaluru | 11/06/1969 | 
+FN 0.004 
+   A: Chitust Group Glass LLC | US | New York | 234 Tower, New York |  |  
+   B: Pinnacle Global Logistics LLC. | US | 234 Tower, New York |  | 15 Sep 1979 | 
+FN 0.018 
+   A: Maplecroft Imports Cement Limited | GB | Edinburgh |  | 2020 |  
+   B: Maplecroft Impo | GB | Edinburgh | 384 Chambers, Edinburgh |  | 
+FN -1.000 
+   A: Quinoss Intl. Pigments SA | BR | Curitiba |  |  |  
+   B: Ithan Global Seeds SA | BR |  |  |  | 
+FN -1.000 
+   A: Erizon and Sons Alloys KK |  |  |  | 19 Jun 1964 |  
+   B: Toravi United Solutions KK | JP | Tokyo |  |  | 
+FN -1.000 
+   A: Joross Global Fisheries Limited | GB | Birmingham |  | 1962-10-07 |  
+   B:  | GB | Birmingham | 148 Compound, Birmingham | 1962 | 
+FN 0.021 
+   A:  | US |  | 298 Industrial Estate, Seattle | 06/28/1987 | A86149908 
+   B: Draan Metals Incorrporated | US | SEA | 298 Industrial Estate, Seattle | 06/28/1987 | B86149908
+FN -1.000 
+   A: Torzon Exports Fisheries N.V. | NL |  |  |  |  
+   B: Mortise Group Agro N.V. | NL | Utrecht |  | 1987 | 
+FN -1.000 
+   A: Ithoss Overseas Cement PTE LTD | SG | Singapore | 136 Chambers, Singapore |  |  
+   B: Bharwan Group Metals Pte Ltd | SG | Singapore |  | 11/08/2023 | 
+FN -1.000 
+   A: lintel & co holdings n.v. | NL | Amsterdam |  | 2009 | A32289552 
+   B: Noryer Overseas Trading N.V. | NL | Amsterdam |  |  | 
+FN 0.001 
+   A: draika united packaging incorporated | US |  |  |  |  
+   B: Draika United Packaging INC | US |  | 313 Chambers, Chicago | 1 Jun 1990 | 
+FN -1.000 
+   A: ULMAVIFORGINGS SA | FR | Nantes |  | 23 Oct 2008 |  
+   B: ulmavi forgings s.a. | FR | Nantes | 112 Business Park, Nantes |  | 
+FN -1.000 
+   A: Arell  vOerseas Minerals LLC | AE | Abu Dhabi | 98 Industrial Estate, Abu Dhabi |  |  
+   B:  | AE | Abu Dhabi |  | 08/16/2014 | 
+FN -1.000 
+   A: Draust Granite FZE | AE | Abu Dhabi |  |  |  
+   B: YASHARD BROTHERS TECHNOLOGIES FZE | AE |  |  | 25/08/1966 | B49285029
+FN -1.000 
+   A: Sanjivani Overseas Fasteners SA | FR | PAR |  | 1977 |  
+   B: Northgate United Alloys SA | FR | Paris | 23 Works, Paris | 1977-12-18 | 
+FN -1.000 
+   A: HIRAODA EXPORTS POLYMERS G.M.B.H. | DE | Koln |  |  |  
+   B: Kaloda Overseas Electronics GmbH | DE | Koln |  |  | 
+FN -1.000 
+   A: Ulmuna Group Alloys Pte. Ltd. | SG | Singapore | 230 Export Promotion Zone, Singapore | 05/03/2005 |  
+   B: Dhanavi Imporst Castings Pte. Ltd. | SG | Singapore |  | 2005 | 
+FN -1.000 
+   A: Fennel Overseas Holdings Private Limited | IN | HYD |  | 1988 | A55995057 
+   B: Zenith  Resins Private Limited | IN | Hyderabad |  |  | 
+FN -1.000 
+   A: Draan Imports Castings LLC | US | Seattle | 71 Chambers, Seattle |  |  
+   B: Kalwan & Sons Capital LLC | US | Seattle |  | 01/04/1954 | 
+FN 0.001 
+   A: Eastwood O/S Logistics Pte. Ltd. | SG | Singapore |  | 16/02/1986 |  
+   B: EASTWOOD OVERSEAS LOGISTICS PTE. TLD. | SG | Singapore | 256 Chambers, Singapore | 1986 | B44895269
+FN 0.403 
+   A: Falell Finance Pvt. Ltd. |  |  |  | 16 Feb 2012 | A69862023 
+   B: Falell Finannce Pvt. Ltd. | IN | Delhi | 122 Export Promotion Zone, Delhi | 16/02/2012 | B69862023
+FN 0.001 
+   A: Ignis  Group Polymers SA | FR | Nantes | 273 Works, Nantes | 26 May 1980 | A38023254 
+   B: Ignis Group Polymers S.A. | FR |  |  |  | 
+FN 0.013 
+   A: Yorith and Sons Ceramics Co Ltd | JP | Fukuoka | 144 Trade Centre, Fukuoka | 0000-00-00 |  
+   B: Yorith & Sons Ceramics Co., Ltd. | JP | Fukuoka |  | 20/01/1988 | 
+FN -1.000 
+   A: Galara and Co Timber Pte Ltd | SG | Singapore |  | 21/06/2013 |  
+   B: Quoin International Timber Pte Limited | SG | Singapore | 173 Export Promotion Zone, Singapore |  | 
+FN -1.000 
+   A: Varwan Exports Seeds B.V. | NL | Rotterdam | 365 Industrial Estate, Rotterdam | 2012-05-25 |  
+   B: Vasant Allied Agro B.V |  | Rotterdam |  |  | 
+FN 0.001 
+   A: Praszon National Cheem. Corporation | US |  | 51 Compound, Chicago |  |  
+   B: Praszon National Chemicals Corporation | US |  |  |  | 
+FN 0.001 
+   A: Crescent Finance SARL | FR | Lyon |  | 27/05/2013 |  
+   B: YORZON GROUP ENGINEERING SARL | FR | Lyon |  | 2013-05-27 | 
+FN -1.000 
+   A: Xanzon Metals KK | JP | Tokyo |  |  | A69696129 
+   B: Harbour Imports Agro K.K. | JP |  | 283 Works, Tokyo | 16 Feb 1995 | 
+FN 0.032 
+   A: BHAROSS GLOBAL TECHNOLOGIES S.A |  |  |  | 25 Oct 1978 |  
+   B: Peregrine Allied Pigments SA | BR |  | 257 Compound, Rio de Janeiro | 1978-10-25 | B24554278
+FN -1.000 
+   A: Varuna Brothers Power PLC | GB |  |  | 1977-04-22 |  
+   B: Varan Group Holdings PLC | GB | Birmingham |  |  | B45456457
+FN -1.000 
+   A: Quarry  United Infrastructure LLC | US | Boston | 380 Chambers, Boston | 26 Jun 1997 |  
+   B: Ravard O/S Timber LLC | US | Boston |  |  | 
+FN -1.000 
+   A: Yorika & Co Steel N.V. | NL |  | 386 Compound, Utrecht |  | A64910708 
+   B: Northgate National Seeds N.V. | NL | Utrecht |  |  | 
+FN -1.000 
+   A: Yorika Cables LLC | US |  | Atlanta | 08/10/1975 |  
+   B: Varwan Global Granite LLC | US |  |  | 1975 | B70362174
+FN -1.000 
+   A: WENODA  POWER PTE LIMITED | SG | Singapore |  |  |  
+   B: Wenoda Power PteLtd |  |  |  |  | 
+FN -1.000 
+   A: Lakshmi Industries Pte. Ltd. |  | Singapore |  |  |  
+   B: Lakshmi nds Pte Ltd | SG | Singapore |  |  | B50146865
+FN 0.271 
+   A: Lorard Exports Castings Pte. Ltd. | SG |  |  | 1975-12-14 | A40789078 
+   B: LORARD EXPORTS CASTINGS PTE LTD | SG | Singapore |  |  | 
+FN -1.000 
+   A: Peleen  International Fisheries Pvt Ltd | IN | Indore |  | 09/19/1991 |  
+   B: Lorith & Co Capital Private Limited | IN |  |  |  | 
+FN 0.034 
+   A: Loresh  Textiles KK | JP |  | 277 Tower, Osaka |  |  
+   B: Loresh Te | JP | OSA |  |  | 
+FN -1.000 
+   A: DHANORN GROUP TRADING S.A | BR | Rio de Janeiro |  | 1985-01-16 | A53314772 
+   B: Dhanorn Group Trdaing S.A |  | Rio de Janeiro | 135 Phase II, Rio de Janeiro |  | 
+FN -1.000 
+   A: Rudhyx Brothers Logistics N.V. | NL | Eindhoven | 59 Chambers, Eindhoven | 1976-01-06 |  
+   B: Corvid Imports Chemicals N.V. | NL | Eindhoven |  |  | 
+FN 0.000 
+   A: Wenzon United Pharmaceuticals Inc | US |  |  | 2011 | A33131582 
+   B: Wenzon United Phrama INC | US | Chicago | 298 Trade Centre, Chicago |  | 
+FN 0.427 
+   A: Falll International Adhesives CO LTD | JP | Yokohama |  | 06/11/1977 |  
+   B: Falell International Adhesives CO LTD | JP | Yokohama |  |  | 
+FN 0.341 
+   A: Joross Exports Seeds Limited | GB | Glasgow |  | 06/09/1966 | A62891626 
+   B: Clearwater Imports Forgings Limited |  |  |  | 1966-06-09 | 
+FN -1.000 
+   A: RAVZON ENGINEERING FZE | AE | Dubai |  |  | A84549435 
+   B: Helios Exorts Engg FZE | AE | Dubai |  | 03/09/2016 | 
+FN -1.000 
+   A: RAVITH CHEMICALS LLC | US | Chicago |  | 2018 |  
+   B: Bharan Allied Pigments LLC | US | Chicago |  |  | 
+FN -1.000 
+   A: Coryx Group Technologies FZE |  |  | 170 Business Park, Abu Dhabi | 2014 |  
+   B: Peregrine United Power FZE | AE |  |  | 2014-04-11 | 
+FN -1.000 
+   A: Prasan and Sons Castings Ltda. | BR | SAO |  | 8 Jun 1961 |  
+   B: Borealis National Engg Ltda | BR | Sao Paulo |  |  | 
+FN -1.000 
+   A: Eriorn International Packaging KK | JP | Fukuoka |  | 2000 |  
+   B: wenzon international chemicals kk | JP | Fukuoka |  | 2000-06-01 | B73215433
+FN -1.000 
+   A: Coryx Resins LLC | US | Boston | 102 Export Promotion Zone, Boston | 2017-09-03 | A38604462 
+   B: Aruna Allied Castings LLC |  | Boston |  |  | 
+FN -1.000 
+   A: Dhanard Exports Textiles SA | BR |  |  | 1983 |  
+   B: Maplecroft Bearings SA | BR | Curitiba |  | 11/02/1983 | B70207258
+FN -1.000 
+   A: Dhanan Intl. Glass SA |  | Belo Horizonte |  | 04/10/1963 | A78827520 
+   B: Shantyer United Trading SA | BR | Belo Horizonte | 227 Business Park, Belo Horizonte |  | 
+FN -1.000 
+   A: Devaraj and Sons Cement SA | BR | Sao Paulo |  |  |  
+   B: Torika National Steel SA | BR | Sao Paulo | 200 Commerce House, Sao Paulo |  | B78371285
+FN -1.000 
+   A:  | DE | Berlin | 238 Commerce House, Berlin | 09/09/2016 |  
+   B: hiraell & co granite gmbh | DE | Berlin |  |  | 
+FN 0.347 
+   A: Lakeside Imports Pigments Pte Ltd | SG | Singapore | 158 Commerce House, Singapore | 1993-09-19 | A90692321 
+   B: Fairmont Imports Logistics Pte Ltd | SG |  | 158 Commerce House, Singapore |  | B90692321
+FN 0.001 
+   A: Draind and Co Packaging Corporation | US | Atlanta |  | 20 Aug 1984 |  
+   B: Draind and Co Packaging Corporation | US |  |  |  | 
+FN -1.000 
+   A: ignis & co tech sarl | US |  |  | 9 Mar 1998 |  
+   B: Ingis & Co Tech S.A.R.L. | US | Atlanta |  | 1998 | B59608942
+FN 0.000 
+   A: varara itnl. agro b.v | NL | Eindhoven | 223 Tower, Eindhoven | 20/07/1957 |  
+   B: Varara Intl. Agro B.V. | NL | Eindhoven | 223 Tower, Eindhoven | 1957-07-20 | 
+FN 0.001 
+   A: Ravavi and Sons Industries Pte. Ltd. | SG | Singapore |  |  |  
+   B: Ravavi an dSons Industries PTE. LTD. | SG |  |  | 1956-02-14 | B68933842
+FN -1.000 
+   A: Bharara & Sons Glass L.L.C. | AE | Dubai |  | 1977 |  
+   B: XANOSS UNITED CAPITAL LLC. | AE | Dubai |  | 19/06/1977 | B19797850
+FN 0.017 
+   A: Corith United Glass Pte. Ltd. | SG |  | 109 Works, Singapore | 1979-04-25 | A22391325 
+   B: Hiraith Brothers Technologies PTE. LTD. | SG | Singapore | 109 Works, Singapore | 04/25/1979 | B22391325
+FN -1.000 
+   A:  | GB |  |  | 1 Jun 1966 | A63808087 
+   B: LORIND EXPORTS MOTORS LIMITED | GB | Bristol | 271 Export Promotion Zone, Bristol |  | 
+FN 0.030 
+   A: Galorn National Systems Limited | GB | Sheffield | 59 Trade Centre, Sheffield | 2005-10-03 |  
+   B: Hiraara United Paper Limited | GB |  | 59 Trade Centre, Sheffield |  | B46857894
+FN -1.000 
+   A: Lumen Global Agro Private Limited | IN | Ahmedabad |  | 1974-03-17 |  
+   B: Prasan Group Motors Private Limited | IN |  | 356 Tower, Ahmedabad |  | B60774643
+FN -1.000 
+   A: Faluna Allied Rubber Limited | IN | Chennai |  | 04/01/1966 | A10497075 
+   B: Blackwater Engineering Limited | IN | Chennai | 178 Works, Chennai |  | 
+FN 0.028 
+   A: Fulcrum Group Adhesives LLC | US |  | Chicago | 1961-02-13 |  
+   B: Fulcrum Group Adheesives LLC | US |  | 180 Trade Centre, Chicago | 1961 | 
+FN -1.000 
+   A: Draoss Overseas Technologies PLC | GB | Bristol |  |  |  
+   B: Kritiith Overseas Alloys plc | GB | Bristol |  | 03/18/1973 | B73961026
+FN 0.358 
+   A: Wenyx Brothers Pigments FZE | AE | Sharjah | 266 Business Park, Sharjah | 5 Jan 1963 |  
+   B: Ithwan Brothers Systems FZE | AE | Sharjah |  | 05/01/1963 | 
+FN -1.000 
+   A: Bharan Granite Private Limited |  | Hyderabad |  | 2006 |  
+   B: Quineen United Elec. Private Limited | IN | Hyderabad |  | 06/20/2006 | 
+FN -1.000 
+   A: Itheen & Co Textiles SARL | FR | Marseille |  |  |  
+   B: GOKUL BROTHERS CABLES SARL | FR | Marseille |  |  | 
+FN -1.000 
+   A: Jorust  Power Kabushiki Kaisha |  | Fukuoka | 272 Compound, Fukuoka |  |  
+   B: Jorust Powre K.K. | JP | Fukuoka |  | 14/12/1976 | 
