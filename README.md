@@ -1,10 +1,13 @@
 # Solvendo Internship 2026: Kiran Kishore V
 
+**[Technical report (PDF, 3 pages)](Solvendo_Technical_Documentation_KiranKishoreV.pdf)** · **[Demo video (92 s)](Solvendo-demo-KiranKishoreV.mp4)** · [GitHub](https://github.com/kirankishoreV-07) · [Portfolio](https://kiran-s-portfolio-theta.vercel.app) · [LinkedIn](https://www.linkedin.com/in/v-kiran-kishore-370069317)
+
 | Folder | Contents |
 |---|---|
 | `problem_a/` | **The Reconciler.** `./run.sh register_a.csv register_b.csv matches.csv` (our output on the given files: `matches.csv`, 31,468 pairs); offline setup in `SETUP.md`; expected score in `claims.json`; write-up in `README.md` |
 | `problem_b/` | **The Verifier.** `answers.json`, `claims_check.json`, and the evidence ledger in `evidence/`; write-up in `README.md` |
 | `Solvendo_Technical_Documentation_KiranKishoreV.pdf` | **Start here.** 3-page technical write-up: architecture, results, ceiling analysis, verification method |
+| `Solvendo-demo-KiranKishoreV.mp4` | 92-second walkthrough: a live run, how pairs are decided, results, and the Problem B verdicts |
 | `DECISIONS.md` | Where and why we changed direction |
 | `APPROACH.md` | The planning document as it evolved (v1 → final) |
 | `prompt_history/` | The raw, unedited AI session transcript |
